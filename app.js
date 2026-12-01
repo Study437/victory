@@ -179,7 +179,7 @@
   let latestAssetsMap = null;
   let latestReleasePromise = null;
 
-  const RELEASE_CACHE_KEY = 'venera-latest-release-assets-v1';
+  const RELEASE_CACHE_KEY = `venera-latest-release-assets-v1:${cfg.android.latestReleaseApi}`;
   const RELEASE_CACHE_TTL_MS = 5 * 60 * 1000;
 
   function loadCachedAssets() {

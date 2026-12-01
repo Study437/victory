@@ -8,8 +8,8 @@ window.VENERA_CONFIG = {
 
   android: {
     minVersion: 'Android 8.0 及以上',
-    latestReleaseApi: 'https://gitee.com/api/v5/repos/HG955/victory/releases/latest',
-    releasesFallbackUrl: 'https://gitee.com/HG955/victory/releases',
+    latestReleaseApi: 'https://gitee.com/api/v5/repos/HG955/victory-release/releases/latest',
+    releasesFallbackUrl: 'https://gitee.com/HG955/victory-release/releases',
     channels: [
       {
         id: 'arm64-v8a',
